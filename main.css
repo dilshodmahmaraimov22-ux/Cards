@@ -1,0 +1,173 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.card-list {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: 55px;
+}
+
+span {
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -1.2px;
+    text-align: center;
+}
+
+.card-titles {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #6E728E;
+    margin-bottom: 50px;
+}
+
+.card1-item {
+    width: 330px;
+    height: 480px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: rgb(217, 223, 228);
+    padding: 8px;
+}
+
+.card1-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-align: center;
+    margin-bottom: 30px;
+    border: none;
+}
+
+.card1-text1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 71px;
+    letter-spacing: -2.16px;
+    color: #4A4D60;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 50px;
+}
+
+.card2-text1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 71px;
+    letter-spacing: -2.16px;
+    color: #4A4D60;
+    margin-bottom: 40px;
+    color: white;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.card1-text2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #6E728E;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+hr {
+    width: 280px;
+    text-align: center;
+    margin: 0 auto;
+    
+}
+
+.card2-item {
+    width: 350px;
+    height: 520px;
+    text-align: center;
+    padding: 20px;
+    background-color: #A2A7F0;
+    border-radius: 8px;
+    color: white;
+}
+
+.card2-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-align: center;
+    margin-bottom: 38px;
+    border: none;
+    color: white;
+}
+
+.card2-text2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #6E728E;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.card1-btn {
+    padding: 12px 80px;
+    margin-top: 30px;
+    border: none;
+    background-color: #696EDD;
+    border-radius: 10px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 1.39px;
+    text-align: center;
+}
+
+.card2-btn {
+    padding: 12px 80px;
+    margin-top: 28px;
+    border: none;
+    background-color: white;
+    border-radius: 10px;
+    color: #696EDD;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 1.39px;
+    text-align: center;
+}
